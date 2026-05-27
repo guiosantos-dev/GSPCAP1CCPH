@@ -29,6 +29,7 @@ O programa exibe no terminal a análise de cada ciclo e o relatório final da mi
 ## Regras de alerta
 
 | Sensor        | NORMAL          | ATENÇÃO              | CRÍTICO       |
+|                                                                        |
 | Temperatura   | 18 °C a 30 °C   | < 18 °C ou 30–35 °C  | > 35 °C       |
 | Comunicação   | ≥ 60%           | 30% a 59%            | < 30%         |
 | Bateria       | ≥ 50%           | 20% a 49%            | < 20%         |
